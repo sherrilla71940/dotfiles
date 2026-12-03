@@ -1,0 +1,8 @@
+interface:
+  display_name: "Implement Recommendations"
+  short_description: "Turn concrete recommendations into changes"
+  default_prompt: "Use $implement-recommendations to enable this mode for the current conversation."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: false
